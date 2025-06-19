@@ -1,5 +1,11 @@
 # desk-kpd: Multi-function Keypad 
 
+# Dependencies
+
+- ESP-IDF
+- ESP-IDF VSCode Extension
+- usbipd-win
+
 ## Features to be added:
 
 - 5 Hot-swap keys
