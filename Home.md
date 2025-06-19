@@ -4,7 +4,7 @@
 
 - ESP-IDF
 - ESP-IDF VSCode Extension
-- usbipd-win
+- usbipd-win ([Tutorial](https://learn.microsoft.com/en-us/windows/wsl/connect-usb))
 
 ## Features to be added:
 
